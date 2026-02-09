@@ -1,3 +1,4 @@
+
 <style>
     @media print {
         /* 1. Sembunyikan SEMUA elemen di halaman web */
@@ -37,6 +38,7 @@
     }
 </style>
 
+
 <div class="container-fluid py-4">
     
     <div class="d-flex justify-content-between align-items-center mb-4 no-print">
@@ -63,7 +65,7 @@
                     </div>
                 </div>
                 <div class="text-end">
-                    <h4 class="fw-bold text-uppercase mb-1" style="letter-spacing: 1px;">Berita Acara</h4>
+                    <h4 class="fw-bold text-uppercase mb-1" style="letter-spacing: 1px;">Serah Terima</h4>
                     <span class="badge bg-primary bg-opacity-10 text-primary border border-primary border-opacity-10 px-3 py-2 fs-6">
                         No: BAST/2024/X/001
                     </span>
@@ -88,7 +90,7 @@
                             </tr>
                             <tr>
                                 <td class="text-muted">Jabatan</td>
-                                <td class="text-dark">: Staff Inventory</td>
+                                <td class="text-dark">: Admin Aset</td>
                             </tr>
                             <tr>
                                 <td class="text-muted">Divisi</td>
@@ -170,7 +172,7 @@
                     <p class="fw-bold small">PIHAK PERTAMA</p>
                     <br><br><br>
                     <p class="fw-bold text-decoration-underline mb-0">Budi Santoso</p>
-                    <p class="small text-muted">Admin Inventory</p>
+                    <p class="small text-muted">Admin Aset</p>
                 </div>
                 <div class="col-6 text-center">
                     <p class="small text-muted mb-1">Yang Menerima,</p>

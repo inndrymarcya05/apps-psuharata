@@ -95,9 +95,9 @@
         <a href="?pg=Kserah&fl=list" class="btn btn-light border bg-white text-secondary btn-sm px-4 fw-bold">
             Batal
         </a>
-        <button type="submit" class="btn btn-primary btn-sm px-4 fw-bold shadow-sm">
+        <a href="?pg=Kserah&fl=list" class="btn btn-primary btn-sm px-4 fw-bold shadow-sm">
             <i class="bi bi-save me-1"></i> Simpan Surat
-        </button>
+        </a>
     </div>
 
 </div>
